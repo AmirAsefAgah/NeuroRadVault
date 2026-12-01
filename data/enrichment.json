@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-01 11:23:15 UTC",
- "registry_source": "project catalogue (mirror refreshed 2026-11-01)",
- "count": 368,
+ "generated": "2026-12-01 22:53:20 UTC",
+ "registry_source": "project catalogue (mirror refreshed 2026-12-01)",
+ "count": 386,
  "datasets": {
   "brats-2012": {},
   "brats-2013": {},
@@ -247,6 +247,21 @@
   "cptac-gbm-clinical-proteomic-tumor-analysis-consortium-gliob": {},
   "rider-neuro-mri-reference-image-database-to-evaluate-therapy": {},
   "acrin-fmiso-brain-acrin-6684": {},
+  "ucsd-bmets-longitudinal-ucsd-brain-metastases-longitudinal-m": {
+   "auto_error": "tcia: collection 'ucsd-bmets-longitudinal' not in the public NBIA API (download from the TCIA page)"
+  },
+  "cfb-gbm-centre-fran-ois-baclesse-glioblastoma": {
+   "auto_error": "tcia: collection 'cfb-gbm' not in the public NBIA API (download from the TCIA page)"
+  },
+  "diagnostic-and-follow-up-mris-cts-radiotherapy-and-radiomics": {
+   "downloader": {
+    "type": "zenodo",
+    "arg": "23171182"
+   },
+   "size_bytes": 15137825731,
+   "file_count": 47
+  },
+  "expert-annotated-brain-mri-dataset-for-tumor-characterizatio": {},
   "atlas-anatomical-tracings-of-lesions-after-stroke-v2-0": {},
   "aisd-acute-ischemic-stroke-dataset": {},
   "brain-stroke-ct-image-dataset": {},
@@ -417,6 +432,41 @@
    "size_bytes": 1169933125,
    "size_note": "OpenNeuro ds003367 v1.0.0",
    "link": "https://openneuro.org/datasets/ds003367"
+  },
+  "baseline-non-contrast-head-ct-for-stroke-triage-multi-class-": {
+   "downloader": {
+    "type": "zenodo",
+    "arg": "21162781"
+   },
+   "size_bytes": 640834744,
+   "file_count": 1
+  },
+  "strokecolombia-multicenter-non-contrast-head-ct-of-suspected": {
+   "downloader": {
+    "type": "figshare",
+    "arg": [
+     "article",
+     "34942444"
+    ]
+   },
+   "size_bytes": 4123034680,
+   "file_count": 6
+  },
+  "multimodal-fine-grained-annotated-dataset-for-ischemic-strok": {
+   "downloader": {
+    "type": "zenodo",
+    "arg": "24624966"
+   },
+   "size_bytes": 3615655216,
+   "file_count": 1
+  },
+  "weststroke-10k-900-case-original-data-preview-subset": {
+   "downloader": {
+    "type": "zenodo",
+    "arg": "23768763"
+   },
+   "size_bytes": 15570201089,
+   "file_count": 8
   },
   "scan-standardized-centralized-alzheimer-s-related-dementias-": {},
   "adni-alzheimer-s-disease-neuroimaging-initiative": {},
@@ -608,8 +658,8 @@
     "type": "openneuro",
     "arg": "ds005906"
    },
-   "size_bytes": 1516217848,
-   "size_note": "OpenNeuro ds005906 v1.0.8",
+   "size_bytes": 1516218008,
+   "size_note": "OpenNeuro ds005906 v1.0.10",
    "link": "https://openneuro.org/datasets/ds005906"
   },
   "mslesseg-multiple-sclerosis-lesion-segmentation-dataset-icpr": {},
@@ -644,6 +694,14 @@
    "size_bytes": 69398238690,
    "size_note": "OpenNeuro ds005263 v1.0.1",
    "link": "https://openneuro.org/datasets/ds005263"
+  },
+  "multiple-sclerosis-disease-evolution-assessment-in-brain-mri": {
+   "downloader": {
+    "type": "zenodo",
+    "arg": "23097775"
+   },
+   "size_bytes": 193066936,
+   "file_count": 1
   },
   "spine-metastatic-bone-cancer-pre-and-post-radiotherapy-ct-sp": {
    "downloader": {
@@ -792,8 +850,8 @@
     "type": "openneuro",
     "arg": "ds005616"
    },
-   "size_bytes": 2700004271,
-   "size_note": "OpenNeuro ds005616 v1.1.6",
+   "size_bytes": 2700004327,
+   "size_note": "OpenNeuro ds005616 v1.1.7",
    "link": "https://openneuro.org/datasets/ds005616"
   },
   "lumbarsr-paired-clinical-ct-and-photon-counting-micro-ct-of-": {},
@@ -834,6 +892,14 @@
    "link": "https://openneuro.org/datasets/ds004926"
   },
   "paired-robotic-and-handheld-lumbar-spine-ultrasound-with-gro": {},
+  "multi-label-annotated-cervical-spine-mri-dataset-of-degenera": {
+   "downloader": {
+    "type": "zenodo",
+    "arg": "23297455"
+   },
+   "size_bytes": 16372735,
+   "file_count": 1
+  },
   "ideas-imaging-database-for-epilepsy-and-surgery": {
    "downloader": {
     "type": "openneuro",
@@ -1042,6 +1108,63 @@
    "link": "https://openneuro.org/datasets/ds004776"
   },
   "mother-of-unification-studies-mous": {},
+  "multimodal-structural-mri-and-clinical-dataset-of-adults-wit": {
+   "downloader": {
+    "type": "openneuro",
+    "arg": "ds009047"
+   },
+   "size_bytes": 1781979189,
+   "size_note": "OpenNeuro ds009047 v1.0.0",
+   "link": "https://openneuro.org/datasets/ds009047"
+  },
+  "tpil-chronic-low-back-pain-longitudinal-no-treatment": {
+   "downloader": {
+    "type": "openneuro",
+    "arg": "ds008919"
+   },
+   "size_bytes": 29162640675,
+   "size_note": "OpenNeuro ds008919 v1.0.1",
+   "link": "https://openneuro.org/datasets/ds008919"
+  },
+  "pedi-cranial-ct-healthy-healthy-pediatric-cranial-ct": {
+   "auto_error": "tcia: collection 'pedi-cranial-ct-healthy' not in the public NBIA API (download from the TCIA page)"
+  },
+  "paired-head-ct-mri-dataset-for-cross-modality-image-synthesi": {
+   "downloader": {
+    "type": "zenodo",
+    "arg": "17486320"
+   },
+   "size_bytes": 40058966194,
+   "file_count": 5
+  },
+  "fomo260k-large-scale-heterogeneous-3d-brain-mri-dataset-for-": {},
+  "mr-eye-2-0-ophthalmic-mri": {
+   "downloader": {
+    "type": "openneuro",
+    "arg": "ds009125"
+   },
+   "size_bytes": 198237947652,
+   "size_note": "OpenNeuro ds009125 v1.0.0",
+   "link": "https://openneuro.org/datasets/ds009125"
+  },
+  "hippocampal-perfusion-and-microvascular-pulsatility-across-a": {
+   "downloader": {
+    "type": "openneuro",
+    "arg": "ds008942"
+   },
+   "size_bytes": 33110807993,
+   "size_note": "OpenNeuro ds008942 v1.0.0",
+   "link": "https://openneuro.org/datasets/ds008942"
+  },
+  "umr-5t-human-mri": {
+   "downloader": {
+    "type": "openneuro",
+    "arg": "ds008970"
+   },
+   "size_bytes": 14777576067,
+   "size_note": "OpenNeuro ds008970 v1.1.0",
+   "link": "https://openneuro.org/datasets/ds008970"
+  },
   "province-of-ontario-neurodevelopmental-network-pond-dataset": {},
   "baby-open-brains-bobs-repository": {},
   "nih-pediatric-mri-data-repository-pedsmri": {},
@@ -1053,8 +1176,8 @@
     "type": "openneuro",
     "arg": "ds007182"
    },
-   "size_bytes": 157091571829,
-   "size_note": "OpenNeuro ds007182 v1.0.1",
+   "size_bytes": 157091571877,
+   "size_note": "OpenNeuro ds007182 v1.0.2",
    "link": "https://openneuro.org/datasets/ds007182"
   },
   "abide-1-autism-brain-imaging-data-exchange": {},
